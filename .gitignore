@@ -1,3 +1,28 @@
+# # Python cache
+# __pycache__/
+# *.pyc
+
+# # Virtual environments
+# venv/
+# .env/
+# .venv/
+
+# # Environment variables
+# *.env
+
+# # Data / embeddings / vector indexes (bulk)
+# data/
+# embeddings/
+# vector_store/
+
+# # OS / Editor junk
+# .DS_Store
+# Thumbs.db
+# .vscode/
+# .idea/
+
+
+
 # Python cache
 __pycache__/
 *.pyc
@@ -10,8 +35,22 @@ venv/
 # Environment variables
 *.env
 
+# Data / embeddings / vector indexes (bulk) - DO NOT COMMIT
+data/
+embeddings/
+vector_store/
+
 # OS / Editor junk
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+
+
+# Unused / test scripts (ignored by Git)
+check_dial_models.py
+check_papers.py
+chunk_abstracts.py
+generate_embeddings_test.py
+dial_api.py
+
