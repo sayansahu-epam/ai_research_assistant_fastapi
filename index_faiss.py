@@ -1,31 +1,3 @@
-# import json
-# import faiss
-# import numpy as np
-# import os
-
-# # Load embeddings
-# with open("data/chunks_embeddings.json", "r", encoding="utf-8") as f:
-#     chunks = json.load(f)
-
-# # Get dimension of embeddings
-# d = len(chunks[0]["embedding"])
-# print(f"Embedding dimension: {d}")
-
-# # Create FAISS index (FlatL2)
-# index = faiss.IndexFlatL2(d)
-
-# # Convert embeddings to numpy array
-# embeddings_matrix = np.array([chunk["embedding"] for chunk in chunks], dtype='float32')
-
-# # Add embeddings to the index
-# index.add(embeddings_matrix)
-
-# print(f"Number of vectors in FAISS index: {index.ntotal}")
-
-# # Optional: save the index for later use
-# os.makedirs("data", exist_ok=True)
-# faiss.write_index(index, "data/faiss_index.index")
-# print("FAISS index saved to data/faiss_index.index")
 
 
 
