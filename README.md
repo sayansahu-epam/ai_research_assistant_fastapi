@@ -21,19 +21,6 @@ The app allows users to:
 ✅ Summarize individual papers
 ✅ Maintain multi-turn conversation context
 
-🏗️ Project Structure (current)
-project/
-│── app.py                   # Streamlit frontend
-│── fastapi_app.py           # FastAPI backend
-│── rag_query.py             # RAG pipeline (FAISS + Dial)
-│── generate_embeddings.py   # Embedding generation
-│── build_faiss_index.py     # FAISS index builder
-│── data/                    # Raw + processed data (ignored by git)
-│── embeddings/              # Embedding files (ignored by git)
-│── vector_store/            # FAISS index + metadata (ignored)
-│── .gitignore
-│── requirements.txt
-
 🚀 Tech Stack
 Layer	Technology
 Frontend	Streamlit UI
